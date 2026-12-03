@@ -23,11 +23,15 @@ As of alpha 14. The installer reads your pedal before writing anything and stops
 | Black Box | 016, 017, 019, 020, 022, 023 | Supported (016, 019, 022 and 023 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) |
 | Tank Mini | 009, 011 | Supported | Yes | Yes |
 
+A Tank-G or Tank-B sold under another brand (Lekato, Yuimer, Playwell, NMD) is the same pedal: if the installer recognizes it, it
+installs the same way.
+
 **Not yet:**
 
 - **Tank-G v2 on 96, 53 or older:** update it first with M-VAVE's M-UPGRADE from [m-vave.com/download](https://m-vave.com/download),
   then run the installer. That update puts the factory presets, amps and cabs back, so save your own with M-EFCS first.
 - **Tank-G v1 on 99** and **Tank-B on 98 or 99:** not supported yet.
+- **Ziron Station G and Station B:** not yet. A test version is ready and waiting for tests on real pedals.
 - **Any other pedal or version:** run the [UltraRig Check](../../releases/tag/check1) and send the report. Requests are welcome.
 
 ## Download
