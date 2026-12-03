@@ -1,34 +1,52 @@
-# UltraRig for the M-VAVE Tank-G v1 and v2
+# UltraRig for the M-VAVE Tank-G, Tank-B, Black Box and Tank Mini
 
-UltraRig is an alternative firmware for the **M-VAVE Tank-G v1 and v2** guitar multi-effects pedals: NAM (Neural Amp Modeler) A2-Lite
+UltraRig is an alternative firmware for the **M-VAVE Tank-G, Tank-B, Black Box and Tank Mini** multi-effects pedals ([which ones](#supported-pedals)): NAM (Neural Amp Modeler) A2-Lite
 amp captures, an editable effects chain with parallel branches, cabinet IRs, 32 presets with 4 scenes each, a tuner, and a control page
 that runs in your browser, plus an optional Android app over Bluetooth. Out of the box the footswitches work like the factory firmware
 (8 banks of 4 presets, a Live mode for the effects and the knobs), or you can give each one your own actions.
 
 > **Status: public alpha.** Expect bugs. It works well, but it keeps changing: I build it on my own and the community helps me by testing it, so you use it at your own risk, at home or on stage. Keep the backup the installer makes.
-> UltraRig is **not affiliated with or endorsed by M-VAVE / Cuvave / Sinco or JieLi**. "M-VAVE" and "Tank-G" are trademarks of their owners
+> UltraRig is **not affiliated with or endorsed by M-VAVE / Cuvave / Sinco or JieLi**. "M-VAVE", "Tank-G", "Tank-B", "Black Box" and "Tank Mini" are trademarks of their owners
 > and are used here only to name the compatible hardware.
 
 **Website and release news:** [ultrarig.app](https://ultrarig.app). Leave your email there to get a note when a new version is out.
 
+## Supported pedals
+
+As of alpha 14. The installer reads your pedal before writing anything and stops if it isn't supported.
+
+| Pedal | Factory firmware | Status | Windows | Mac |
+|---|---|---|---|---|
+| Tank-G v2 | 97, 98, 99 | Supported | Yes | Yes |
+| Tank-G v1 | 97, 98 | Supported | Yes | Yes |
+| Tank-B v1 and v2 | 100 | Supported | Yes | Yes |
+| Black Box | 016, 017, 019, 020, 022, 023 | Supported (016, 019, 022 and 023 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) |
+| Tank Mini | 009, 011 | Supported | Yes | Yes |
+
+**Not yet:**
+
+- **Tank-G v2 on 96, 53 or older:** update it first with M-VAVE's M-UPGRADE from [m-vave.com/download](https://m-vave.com/download),
+  then run the installer. That update puts the factory presets, amps and cabs back, so save your own with M-EFCS first.
+- **Tank-G v1 on 99** and **Tank-B on 98 or 99:** not supported yet.
+- **Any other pedal or version:** run the [UltraRig Check](../../releases/tag/check1) and send the report. Requests are welcome.
+
 ## Download
 
-Every version is in [Releases](../../releases/latest). Pick the file for your pedal:
+Every version is in [Releases](../../releases/latest). The Black Box and the Tank Mini have their own release next to each Tank one
+(for example `alpha14-blackbox` and `alpha14-mini`), or pick your pedal at [ultrarig.app](https://ultrarig.app/#download). For the Tank-G and the Tank-B:
 
 | File | For |
 |---|---|
-| `UltraRig-<version>-v2-win.zip` | Tank-G **v2**: the installer and the control page, for Windows |
-| `UltraRig-<version>-v1-win.zip` | Tank-G **v1**: the same, for the v1 |
+| `UltraRig-<version>-v2-win.zip` | Tank-G and Tank-B **v2**: the installer and the control page, for Windows (`-v2-mac.dmg` for a Mac) |
+| `UltraRig-<version>-v1-win.zip` | Tank-G and Tank-B **v1**: the same, for the v1 (`-v1-mac.dmg` for a Mac) |
 | `UltraRig-<version>-android.apk` | Optional: the Android app |
 
 Not sure which one you have? The installer tells you, and it refuses a package made for the other board.
 
 ## Before you install
 
-- **Factory firmware 97 or 98.** On 96, 53 or older, update first with M-VAVE's M-UPGRADE from [m-vave.com/download](https://m-vave.com/download)
-  (it installs 98). That update puts the factory presets, amps and cabs back, so save your own with M-EFCS first. Newer than 98 is not
-  tested, and rebrands (Lekato, Playwell, Yuimer, NMD) haven't been tested either.
-- Windows 10 or 11 to install, Chrome or Edge for the control page, and a USB **data** cable plugged straight into the computer (no hub).
+- **A supported pedal and factory firmware:** see [Supported pedals](#supported-pedals).
+- Windows 10 or 11 or a Mac to install, Chrome or Edge for the control page, and a USB **data** cable plugged straight into the computer (no hub).
 - The installer checks your pedal before writing anything and, if it isn't supported, stops without changing anything.
 
 ## Install
