@@ -20,7 +20,7 @@ As of alpha 14. The installer reads your pedal before writing anything and stops
 | Tank-G v2 | 97, 98, 99 | Supported | Yes | Yes |
 | Tank-G v1 | 97, 98 | Supported | Yes | Yes |
 | Tank-B v1 and v2 | 100 | Supported | Yes | Yes |
-| Black Box | 016, 017, 019, 020, 022, 023 | Supported (016, 019, 022 and 023 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) |
+| Black Box | 016, 017, 019, 020, 022, 023 | Supported (022 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) |
 | Tank Mini | 009, 011 | Supported | Yes | Yes |
 
 A Tank-G or Tank-B sold under another brand (Lekato, Yuimer, Playwell, NMD) is the same pedal: if the installer recognizes it, it
