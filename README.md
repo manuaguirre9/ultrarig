@@ -2,10 +2,10 @@
 
 UltraRig is an alternative firmware for the **M-VAVE Tank-G, Tank-B, Black Box and Tank Mini** multi-effects pedals ([which ones](#supported-pedals)): NAM (Neural Amp Modeler) A2-Lite
 amp captures, an editable effects chain with parallel branches, cabinet IRs, 32 presets with 4 scenes each, a tuner, and a control page
-that runs in your browser, plus an optional Android app over Bluetooth. Out of the box the footswitches work like the factory firmware
+on your computer (UltraRig Editor), plus optional Android and iPhone apps over Bluetooth. Out of the box the footswitches work like the factory firmware
 (8 banks of 4 presets, a Live mode for the effects and the knobs), or you can give each one your own actions.
 
-> **Status: public alpha.** Expect bugs. It works well, but it keeps changing: I build it on my own and the community helps me by testing it, so you use it at your own risk, at home or on stage. Keep the backup the installer makes.
+> **Status: public alpha.** Expect bugs. It works well, and it keeps getting better with every report: it's a passion project I work on in my spare time, and the community makes it better by testing it. Use it at home or on stage, at your own risk. Keep the backup the installer makes.
 > UltraRig is **not affiliated with or endorsed by M-VAVE / Cuvave / Sinco or JieLi**. "M-VAVE", "Tank-G", "Tank-B", "Black Box" and "Tank Mini" are trademarks of their owners
 > and are used here only to name the compatible hardware.
 
@@ -13,15 +13,22 @@ that runs in your browser, plus an optional Android app over Bluetooth. Out of t
 
 ## Supported pedals
 
-As of alpha 14. The installer reads your pedal before writing anything and stops if it isn't supported.
+As of alpha 15. The installer reads your pedal before writing anything and stops if it isn't supported.
 
-| Pedal | Factory firmware | Status | Windows | Mac |
-|---|---|---|---|---|
-| Tank-G v2 | 97, 98, 99 | Supported | Yes | Yes |
-| Tank-G v1 | 97, 98 | Supported | Yes | Yes |
-| Tank-B v1 and v2 | 100 | Supported | Yes | Yes |
-| Black Box | 016, 017, 019, 020, 022, 023 | Supported (022 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) |
-| Tank Mini | 009, 011 | Supported | Yes | Yes |
+| Pedal | Factory firmware | Status | Windows | Mac | Linux (beta) |
+|---|---|---|---|---|---|
+| Tank-G v2 | 97, 98, 99 | Supported | Yes | Yes | Yes |
+| Tank-G v1 | 97, 98 | Supported | Yes | Yes | Yes |
+| Tank-B v1 and v2 | 100 | Supported | Yes | Yes | Yes |
+| Tank-B v2 | 99 | In testing | Yes | Yes | Yes |
+| Black Box | 016, 017, 019, 020, 022, 023 | Supported (022 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) | Yes (on 022 or 023, the first install needs Windows) |
+| Tank Mini | 009, 011 | Supported | Yes | Yes | Yes |
+| Ziron Station B | 100 | In testing | Yes | Yes | Yes |
+| Ziron Station G | 101 | In testing | Yes | Yes | Yes |
+
+**Cube Baby (guitar, bass and acoustic):** it has its own installer and editor, for Windows, Mac and Linux: [ultrarig.app/cube](https://ultrarig.app/cube).
+
+UltraRig Editor for Mac needs macOS 13 (Ventura) or newer.
 
 A Tank-G or Tank-B sold under another brand (Lekato, Yuimer, Playwell, NMD) is the same pedal: if the installer recognizes it, it
 installs the same way.
@@ -30,19 +37,20 @@ installs the same way.
 
 - **Tank-G v2 on 96, 53 or older:** update it first with M-VAVE's M-UPGRADE from [m-vave.com/download](https://m-vave.com/download),
   then run the installer. That update puts the factory presets, amps and cabs back, so save your own with M-EFCS first.
-- **Tank-G v1 on 99** and **Tank-B on 98 or 99:** not supported yet.
-- **Ziron Station G and Station B:** not yet. A test version is ready and waiting for tests on real pedals.
+- **Tank-G v1 on 99:** not supported yet.
+- **Tank-B v2 on 98 or older, and Tank-B v1 on anything older than 100:** update it first with M-VAVE's M-UPGRADE, then run the installer.
+- **Ziron Station B on an older version than 100, or Station G on an older version than 101:** update it first with Ziron's M-UPGRADE, then run the installer.
 - **Any other pedal or version:** run the [UltraRig Check](../../releases/tag/check1) and send the report. Requests are welcome.
 
 ## Download
 
 Every version is in [Releases](../../releases/latest). The Black Box and the Tank Mini have their own release next to each Tank one
-(for example `alpha14-blackbox` and `alpha14-mini`), or pick your pedal at [ultrarig.app](https://ultrarig.app/#download). For the Tank-G and the Tank-B:
+(for example `alpha15-blackbox` and `alpha15-mini`), or pick your pedal at [ultrarig.app](https://ultrarig.app/#download). For the Tank-G and the Tank-B:
 
 | File | For |
 |---|---|
-| `UltraRig-<version>-v2-win.zip` | Tank-G and Tank-B **v2**: the installer and the control page, for Windows (`-v2-mac.dmg` for a Mac) |
-| `UltraRig-<version>-v1-win.zip` | Tank-G and Tank-B **v1**: the same, for the v1 (`-v1-mac.dmg` for a Mac) |
+| `UltraRig-<version>-v2-win.zip` | Tank-G and Tank-B **v2**: the installer and UltraRig Editor, for Windows (`-v2-mac.dmg` for a Mac, `-v2-linux-x64.tar.gz` for Linux) |
+| `UltraRig-<version>-v1-win.zip` | Tank-G and Tank-B **v1**: the same, for the v1 (`-v1-mac.dmg` for a Mac, `-v1-linux-x64.tar.gz` for Linux) |
 | `UltraRig-<version>-android.apk` | Optional: the Android app |
 
 Not sure which one you have? The installer tells you, and it refuses a package made for the other board.
@@ -50,7 +58,7 @@ Not sure which one you have? The installer tells you, and it refuses a package m
 ## Before you install
 
 - **A supported pedal and factory firmware:** see [Supported pedals](#supported-pedals).
-- Windows 10 or 11 or a Mac to install, Chrome or Edge for the control page, and a USB **data** cable plugged straight into the computer (no hub).
+- Windows 10 or 11, a Mac or Linux (beta) to install, and a USB **data** cable plugged straight into the computer (no hub).
 - The installer checks your pedal before writing anything and, if it isn't supported, stops without changing anything.
 
 ## Install
@@ -61,7 +69,7 @@ Not sure which one you have? The installer tells you, and it refuses a package m
    **Cancel**: that disk is the pedal.
 4. It backs up the whole pedal first, then writes UltraRig and restarts the pedal. Don't unplug or switch off the pedal until the window
    says it's installed.
-5. Open `web\index.html` from the package in Chrome or Edge and click "Connect", or use the Android app.
+5. Open UltraRig Editor, which the installer sets up, and click "Connect". Or use the phone app.
 
 Updating from an older UltraRig is the same installer: click "Update UltraRig". Your presets, captures and IRs are kept.
 
