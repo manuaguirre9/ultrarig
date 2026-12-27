@@ -20,7 +20,6 @@ As of alpha 15. The installer reads your pedal before writing anything and stops
 | Tank-G v2 | 97, 98, 99 | Supported | Yes | Yes | Yes |
 | Tank-G v1 | 97, 98 | Supported | Yes | Yes | Yes |
 | Tank-B v1 and v2 | 100 | Supported | Yes | Yes | Yes |
-| Tank-B v2 | 99 | In testing | Yes | Yes | Yes |
 | Black Box | 016, 017, 019, 020, 022, 023 | Supported (022 still in testing) | Yes | Yes (on 022 or 023, the first install needs Windows) | Yes (on 022 or 023, the first install needs Windows) |
 | Tank Mini | 009, 011 | Supported | Yes | Yes | Yes |
 | Ziron Station B | 100 | In testing | Yes | Yes | Yes |
@@ -38,7 +37,7 @@ installs the same way.
 - **Tank-G v2 on 96, 53 or older:** update it first with M-VAVE's M-UPGRADE from [m-vave.com/download](https://m-vave.com/download),
   then run the installer. That update puts the factory presets, amps and cabs back, so save your own with M-EFCS first.
 - **Tank-G v1 on 99:** not supported yet.
-- **Tank-B v2 on 98 or older, and Tank-B v1 on anything older than 100:** update it first with M-VAVE's M-UPGRADE, then run the installer.
+- **Tank-B v2 on 99 or older, and Tank-B v1 on anything older than 100:** update it to 100 first with M-VAVE's M-UPGRADE, then run the installer. Don't choose 101: it isn't supported yet.
 - **Ziron Station B on an older version than 100, or Station G on an older version than 101:** update it first with Ziron's M-UPGRADE, then run the installer.
 - **Any other pedal or version:** run the [UltraRig Check](../../releases/tag/check1) and send the report. Requests are welcome.
 
