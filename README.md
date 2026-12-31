@@ -39,7 +39,8 @@ installs the same way.
 - **Tank-G v1 on 99:** not supported yet.
 - **Tank-B v2 on 99 or older, and Tank-B v1 on anything older than 100:** update it to 100 first with M-VAVE's M-UPGRADE, then run the installer. Don't choose 101: it isn't supported yet.
 - **Ziron Station B on an older version than 100, or Station G on an older version than 101:** update it first with Ziron's M-UPGRADE, then run the installer.
-- **Any other pedal or version:** run the [UltraRig Check](../../releases/tag/check1) and send the report. Requests are welcome.
+- **Any other pedal or version:** run the UltraRig installer. It checks your pedal before writing anything and tells you if it isn't supported
+  yet. Requests are welcome.
 
 ## Download
 
@@ -74,12 +75,6 @@ Updating from an older UltraRig is the same installer: click "Update UltraRig". 
 
 **Your backup** is in `Documents\tankg_installer\backup_<date>`. It is the only way back to the factory firmware (installer: "Go back to
 the factory firmware"). Copy it somewhere safe and **never share it**: it holds data unique to your unit. Error reports never include it.
-
-## Pedal check (optional)
-
-Want to know first whether your pedal is supported? The [UltraRig Check](../../releases/tag/check1) only reads the pedal and never writes
-anything. Unzip it, read `README-CHECK.txt`, run `UltraRig-Check.exe` and, if you like, send the report file through a
-[Check report issue](../../issues/new?template=check-report.yml).
 
 ## Bugs and ideas
 
